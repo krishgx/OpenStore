@@ -1,6 +1,6 @@
 import type { Project } from '@/lib/catalog/types';
 
-export const githubRepoUrl = 'https://github.com/dev-krish-xyz/OpenStore';
+export const githubRepoUrl = 'https://github.com/krishgx/OpenStore';
 export const twitterUrl = 'https://x.com/krishdotdev';
 
 export const appHref = (project: Pick<Project, 'id'>) => `/app/${project.id}`;
