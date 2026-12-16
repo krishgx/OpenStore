@@ -637,5 +637,16 @@
   "thingport-preview.png": {
     "source": "https://raw.githubusercontent.com/TautvydasDerzinskas/Thingport/main/frontend/src/assets/screenshots/04_model_details_3d_preview.png",
     "bytes": 387188
+  },
+  "knovum-official.png": {
+    "repo": "madebyzan/knovum",
+    "source": "https://raw.githubusercontent.com/madebyzan/knovum/main/public/app-icon.png",
+    "kind": "Official application icon or project logo",
+    "bytes": 53653,
+    "sha256": "ff841836691ca207085b728e423f5f42ab1e883b1b7e38e6c3202664d8716bd3"
+  },
+  "knovum-screen.png": {
+    "source": "https://raw.githubusercontent.com/madebyzan/knovum/main/static/showcase.png",
+    "bytes": 450960
   }
 }

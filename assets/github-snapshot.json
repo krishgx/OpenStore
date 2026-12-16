@@ -1883,6 +1883,47 @@
         "thingport"
       ],
       "archived": false
+    },
+    "madebyzan/knovum": {
+      "full_name": "madebyzan/knovum",
+      "html_url": "https://github.com/madebyzan/knovum",
+      "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
+      "homepage": "https://knovum.app",
+      "stargazers_count": 220,
+      "forks_count": 17,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "pushed_at": "2026-12-16T14:01:08Z",
+      "created_at": "2026-09-09T08:37:54Z",
+      "default_branch": "main",
+      "topics": [
+        "ai-knowledge-base",
+        "ai-notes",
+        "desktop-app",
+        "heptabase-alternative",
+        "infinite-canvas",
+        "knowledge-graph",
+        "knowledge-management",
+        "local-ai",
+        "local-first",
+        "local-llm",
+        "mcp",
+        "note-taking",
+        "notebooklm-alternative",
+        "notion-alternative",
+        "obsidian-alternative",
+        "offline-first",
+        "pkm",
+        "research",
+        "tauri",
+        "transcription"
+      ],
+      "archived": false
     }
   }
 }

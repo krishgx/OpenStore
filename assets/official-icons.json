@@ -510,5 +510,13 @@
     "kind": "Official application icon or project logo",
     "bytes": 1135,
     "sha256": "0e4eb27475f741361b451d010509a5d85a2060d95b8409c1327eeae53ae41d8b"
+  },
+  "knovum": {
+    "file": "knovum-official.png",
+    "repo": "madebyzan/knovum",
+    "source": "https://raw.githubusercontent.com/madebyzan/knovum/main/public/app-icon.png",
+    "kind": "Official application icon or project logo",
+    "bytes": 53653,
+    "sha256": "ff841836691ca207085b728e423f5f42ab1e883b1b7e38e6c3202664d8716bd3"
   }
 }
